@@ -15,6 +15,7 @@
 | Jun 2026 | {Tech: Europe} Munich AI Hackathon | Atira Track Winner | [**CogniSell**](https://github.com/ZeyuuuChen/CogniSell): AI relationship OS for industrial B2B sales (I built the Business Card and Email agents) |
 | Jun 2026 | UnternehmerTUM Innovation Sprint, SAP Cloud Challenge | Winner (team of 5) | [**Cloud Readiness Challenge**](https://github.com/ZeyuuuChen/sapbuilding): gamified SAP ECC to S/4HANA readiness · [live](https://sapbuilding.vercel.app) |
 | Jun 2026 | Hackatune 2026, Music Tech | Side Challenge Winner (team of 3) | [**Zero Note**](https://github.com/ZeyuuuChen/Zero-Note-Drivable-Music): turns any song into drivable music · [live](https://zero-note-drivable-music.vercel.app) |
+| Nov 2026 | START Hack Munich, Feyer: Faster Physics | 4th place, speed ranking (team of 3) | [**Differometor 92× speedup**](https://github.com/ZeyuuuChen/START-Hack-2026-Feyer-MOSTET): optical-physics simulator from 66.8 s to 0.73 s on one CPU core, all 193 gradients unchanged |
 
 ## More things I've built
 
