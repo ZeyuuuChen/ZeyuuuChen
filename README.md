@@ -1,7 +1,12 @@
-<h1 align="center">Hi, I'm Zeyu Chen 👋</h1>
+<p align="center">
+  <img src="assets/header.svg" alt="Zeyu Chen: AI researcher, hackathon builder, photographer" width="100%">
+</p>
 
 <p align="center">
-  AI researcher · hackathon builder · photographer<br/>
+  <img src="assets/typing.svg" alt="AI researcher @ TUM, Munich | 5x hackathon winner | Building games, agents and research tools | Photographer on the side">
+</p>
+
+<p align="center">
   PhD @ TUM, Munich<br/>
   AI 研究者 · 黑客松 Builder · 摄影爱好者 · 慕尼黑工业大学博士
 </p>

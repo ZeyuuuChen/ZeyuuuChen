@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="40" viewBox="0 0 516 40" role="img" aria-label="AI researcher @ TUM, Munich | 5x hackathon winner | Building games, agents and research tools | Photographer on the side">
+  <style>
+    .t { font: 600 20px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #4f46e5; }
+    .cur { fill: #4f46e5; }
+    @media (prefers-color-scheme: dark) { .t { fill: #a5b4fc; } .cur { fill: #a5b4fc; } }
+  </style>
+  <clipPath id="c0"><rect x="0" y="0" height="40" width="0">
+    <animate attributeName="width" calcMode="discrete" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;324;0;0" keyTimes="0;0.00000;0.00357;0.00715;0.01072;0.01429;0.01786;0.02144;0.02501;0.02858;0.03216;0.03573;0.03930;0.04287;0.04645;0.05002;0.05359;0.05717;0.06074;0.06431;0.06788;0.07146;0.07503;0.07860;0.08218;0.08575;0.08932;0.09289;0.09647;0.22350;0.22360;1" dur="12.59s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <g clip-path="url(#c0)"><text x="0" y="27" class="t">AI researcher @ TUM, Munich</text></g>
+  <rect y="7" width="2" height="24" class="cur" opacity="0">
+    <animate attributeName="x" calcMode="discrete" values="2;2;14;26;38;50;62;74;86;98;110;122;134;146;158;170;182;194;206;218;230;242;254;266;278;290;302;314;326;326;2;2" keyTimes="0;0.00000;0.00357;0.00715;0.01072;0.01429;0.01786;0.02144;0.02501;0.02858;0.03216;0.03573;0.03930;0.04287;0.04645;0.05002;0.05359;0.05717;0.06074;0.06431;0.06788;0.07146;0.07503;0.07860;0.08218;0.08575;0.08932;0.09289;0.09647;0.22350;0.22360;1" dur="12.59s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.00000;0.22350;0.22360;1" dur="12.59s" repeatCount="indefinite"/>
+  </rect>
+  <clipPath id="c1"><rect x="0" y="0" height="40" width="0">
+    <animate attributeName="width" calcMode="discrete" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;228;0;0" keyTimes="0;0.24732;0.25089;0.25447;0.25804;0.26161;0.26518;0.26876;0.27233;0.27590;0.27948;0.28305;0.28662;0.29019;0.29377;0.29734;0.30091;0.30449;0.30806;0.31163;0.31520;0.44224;0.44234;1" dur="12.59s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <g clip-path="url(#c1)"><text x="0" y="27" class="t">5x hackathon winner</text></g>
+  <rect y="7" width="2" height="24" class="cur" opacity="0">
+    <animate attributeName="x" calcMode="discrete" values="2;2;14;26;38;50;62;74;86;98;110;122;134;146;158;170;182;194;206;218;230;230;2;2" keyTimes="0;0.24732;0.25089;0.25447;0.25804;0.26161;0.26518;0.26876;0.27233;0.27590;0.27948;0.28305;0.28662;0.29019;0.29377;0.29734;0.30091;0.30449;0.30806;0.31163;0.31520;0.44224;0.44234;1" dur="12.59s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.24732;0.44224;0.44234;1" dur="12.59s" repeatCount="indefinite"/>
+  </rect>
+  <clipPath id="c2"><rect x="0" y="0" height="40" width="0">
+    <animate attributeName="width" calcMode="discrete" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;336;348;360;372;384;396;408;420;432;444;456;468;480;492;492;0;0" keyTimes="0;0.46606;0.46963;0.47320;0.47678;0.48035;0.48392;0.48750;0.49107;0.49464;0.49821;0.50179;0.50536;0.50893;0.51250;0.51608;0.51965;0.52322;0.52680;0.53037;0.53394;0.53751;0.54109;0.54466;0.54823;0.55181;0.55538;0.55895;0.56252;0.56610;0.56967;0.57324;0.57682;0.58039;0.58396;0.58753;0.59111;0.59468;0.59825;0.60183;0.60540;0.60897;0.61254;0.73958;0.73968;1" dur="12.59s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <g clip-path="url(#c2)"><text x="0" y="27" class="t">Building games, agents and research tools</text></g>
+  <rect y="7" width="2" height="24" class="cur" opacity="0">
+    <animate attributeName="x" calcMode="discrete" values="2;2;14;26;38;50;62;74;86;98;110;122;134;146;158;170;182;194;206;218;230;242;254;266;278;290;302;314;326;338;350;362;374;386;398;410;422;434;446;458;470;482;494;494;2;2" keyTimes="0;0.46606;0.46963;0.47320;0.47678;0.48035;0.48392;0.48750;0.49107;0.49464;0.49821;0.50179;0.50536;0.50893;0.51250;0.51608;0.51965;0.52322;0.52680;0.53037;0.53394;0.53751;0.54109;0.54466;0.54823;0.55181;0.55538;0.55895;0.56252;0.56610;0.56967;0.57324;0.57682;0.58039;0.58396;0.58753;0.59111;0.59468;0.59825;0.60183;0.60540;0.60897;0.61254;0.73958;0.73968;1" dur="12.59s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.46606;0.73958;0.73968;1" dur="12.59s" repeatCount="indefinite"/>
+  </rect>
+  <clipPath id="c3"><rect x="0" y="0" height="40" width="0">
+    <animate attributeName="width" calcMode="discrete" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;288;0;0" keyTimes="0;0.76340;0.76697;0.77054;0.77412;0.77769;0.78126;0.78484;0.78841;0.79198;0.79555;0.79913;0.80270;0.80627;0.80985;0.81342;0.81699;0.82056;0.82414;0.82771;0.83128;0.83486;0.83843;0.84200;0.84557;0.84915;0.97618;0.97628;1" dur="12.59s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <g clip-path="url(#c3)"><text x="0" y="27" class="t">Photographer on the side</text></g>
+  <rect y="7" width="2" height="24" class="cur" opacity="0">
+    <animate attributeName="x" calcMode="discrete" values="2;2;14;26;38;50;62;74;86;98;110;122;134;146;158;170;182;194;206;218;230;242;254;266;278;290;290;2;2" keyTimes="0;0.76340;0.76697;0.77054;0.77412;0.77769;0.78126;0.78484;0.78841;0.79198;0.79555;0.79913;0.80270;0.80627;0.80985;0.81342;0.81699;0.82056;0.82414;0.82771;0.83128;0.83486;0.83843;0.84200;0.84557;0.84915;0.97618;0.97628;1" dur="12.59s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.76340;0.97618;0.97628;1" dur="12.59s" repeatCount="indefinite"/>
+  </rect>
+</svg>
