@@ -1,6 +1,6 @@
-<img src="assets/header.svg" alt="Zeyu Chen, PhD researcher, TU Munich" width="100%">
+<img src="assets/header-v2.svg" alt="Zeyu Chen, PhD researcher, TU Munich" width="100%">
 
-<img src="assets/typing.svg" alt="I research how AI sees. I hack odd ideas into real things. I wander the world with a backpack and a camera.">
+<img src="assets/typing-v2.svg" alt="I research how AI sees. I hack odd ideas into real things. I wander the world with a backpack and a camera.">
 
 [**Website**](https://zeyuuuchen.github.io) · [**Play HalloWelt**](https://zeyuuuchen.github.io/#/games)
 
